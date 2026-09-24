@@ -1,0 +1,48 @@
+.playlistgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 16px;
+  padding: 0 12px 36px;
+}
+
+.playlistgrid__card {
+  text-align: left;
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: transform 0.15s var(--ease), border-color 0.15s var(--ease);
+}
+
+.playlistgrid__card:hover {
+  transform: translateY(-3px);
+}
+
+.playlistgrid__card.is-active {
+  border-color: var(--purple);
+}
+
+.playlistgrid__art {
+  aspect-ratio: 1;
+  border-radius: var(--radius-md);
+  background: linear-gradient(155deg, var(--c1), var(--c2));
+}
+.playlistgrid__card--purple .playlistgrid__art { --c1: #a98bff; --c2: #5b34c9; }
+.playlistgrid__card--blue .playlistgrid__art { --c1: #7fb0ff; --c2: #1f5fd1; }
+.playlistgrid__card--green .playlistgrid__art { --c1: #5fe0ab; --c2: #109a62; }
+.playlistgrid__card--red .playlistgrid__art { --c1: #ff9d9d; --c2: #c93636; }
+.playlistgrid__card--grey .playlistgrid__art { --c1: #cfcbd8; --c2: #6b6678; }
+
+.playlistgrid__title {
+  font-weight: 700;
+  font-size: var(--fs-base);
+  margin-bottom: 4px;
+}
+
+.playlistgrid__desc {
+  font-size: var(--fs-xs);
+  color: var(--text-dim);
+}

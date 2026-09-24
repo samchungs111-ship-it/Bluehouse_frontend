@@ -1,0 +1,41 @@
+.tracklist {
+  padding: 8px 0 40px;
+}
+
+.tracklist__header {
+  padding: 0 12px 18px;
+}
+
+.tracklist__title {
+  font-size: var(--fs-xl);
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.tracklist__desc {
+  color: var(--text-dim);
+  font-size: var(--fs-sm);
+}
+
+.tracklist__columns {
+  display: grid;
+  grid-template-columns: 40px 40px 1fr 160px auto auto auto 56px;
+  gap: 14px;
+  padding: 0 12px 8px;
+  font-size: var(--fs-xs);
+  color: var(--text-faint);
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 6px;
+}
+
+.tracklist__rows {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.tracklist__empty {
+  padding: 30px 12px;
+  color: var(--text-faint);
+  font-size: var(--fs-sm);
+}
