@@ -12,7 +12,7 @@ export default function Home({ activePlaylistId, onSelectPlaylist }) {
       <TrackList
         tracks={playlistTracks}
         title={activePlaylist ? activePlaylist.title : 'All songs'}
-        description={activePlaylist ? activePlaylist.description : 'Everything in the Auralis catalog'}
+        description={activePlaylist ? activePlaylist.description : 'Everything in the Auralis catalog:'}
       />
     </div>
   )
